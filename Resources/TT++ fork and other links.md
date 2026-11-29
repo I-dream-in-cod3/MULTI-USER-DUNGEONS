@@ -1,4 +1,5 @@
 # Links to forks
+- https://github.com/jmitchell33/3kdb/tree/master/docs
 - https://github.com/I-dream-in-cod3/mudmap
 - https://github.com/I-dream-in-cod3/aardwolf-tintin-useful-readme-outdated-tho
 - https://github.com/I-dream-in-cod3/discworld-tintin
